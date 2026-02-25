@@ -1,0 +1,28 @@
+/* FAQ Page Styles */
+.faq-hero{background:linear-gradient(135deg,rgba(2,6,23,0.5),rgba(115,83,255,0.1)), url('https://images.unsplash.com/photo-1516534775068-bb57b6439066?q=80&w=2000&auto=format&fit=crop');background-size:cover;background-position:center;padding:100px 20px;text-align:center;color:white;margin-top:14px}
+.faq-hero h1{font-size:56px;margin:0 0 16px;font-weight:700}
+.faq-hero p{font-size:22px;margin:0 0 40px;color:rgba(255,255,255,0.9)}
+.faq-search{display:flex;max-width:550px;margin:0 auto;gap:10px}
+.search-input{flex:1;padding:16px 18px;border-radius:8px;border:none;font-size:16px;background:white}
+.search-btn{padding:16px 20px;background:#000;color:white;border:none;border-radius:8px;cursor:pointer;font-weight:600;font-size:16px}
+
+.faq-content{max-width:1000px;margin:80px auto;padding:0 20px}
+.faq-category{margin-bottom:80px}
+.faq-category h2{font-size:32px;font-weight:700;margin:0 0 12px;color:#0b1220}
+.faq-category .category-desc{color:var(--muted);margin:0 0 36px;font-size:17px}
+
+.faq-items{display:flex;flex-direction:column;gap:14px}
+.faq-item{border:1px solid #e5e7eb;border-radius:10px;overflow:hidden}
+.faq-question{width:100%;padding:22px 24px;text-align:left;background:white;border:none;cursor:pointer;font-size:17px;font-weight:600;color:#0b1220;transition:all .3s ease;display:flex;justify-content:space-between;align-items:center}
+.faq-question:hover{background:#f9fafb;color:#7353ff}
+.faq-question::after{content:"▼";font-size:14px;transition:transform .3s ease}
+.faq-question.active{background:#f3f4f6}
+.faq-question.active::after{transform:rotate(180deg)}
+.faq-answer{max-height:0;overflow:hidden;transition:max-height .3s ease;background:#fafafa}
+.faq-answer.active{max-height:1000px;padding:26px}
+.faq-answer p{margin:0 0 16px;color:#374151;line-height:1.7;font-size:16px}
+.faq-answer p:last-child{margin:0}
+.faq-answer ul{margin:0;padding-left:24px;color:#374151;font-size:16px}
+.faq-answer li{margin:10px 0;line-height:1.7}
+
+@media (max-width:760px){.faq-hero{padding:60px 20px} .faq-hero h1{font-size:28px} .faq-hero p{font-size:15px} .faq-search{flex-direction:column} .faq-content{margin:40px auto}}
